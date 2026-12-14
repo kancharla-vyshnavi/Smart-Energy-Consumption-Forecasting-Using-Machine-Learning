@@ -3,7 +3,7 @@ numpy
 scipy
 matplotlib
 seaborn
-scikit-learn
+scikit-learn==1.9.1
 statsmodels
 xgboost
 tensorflow
